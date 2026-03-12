@@ -177,8 +177,8 @@ e "manga", e armazene a lista modificada completa na variável "resposta05".
 let tempFruta = frutas[2];
 frutas[2] = frutas[5];
 frutas[5] = tempFruta;
-export const resposta05 = frutas;
-
+export const resposta05 =  frutas;
+ 
 /* Questão 6
 Crie um array (também com const ao invés de let) chamado "numeros" com os valores
 7, 2, 4, 9, 8, 6, 1 nesta ordem. Armazene na variável "resposta06" o resultado do

@@ -54,7 +54,7 @@ itemRemovido === "Isso"
           mas ao invés de fazer isso  com o último item da lista, faz isso com
           o primeiro item:
 
-listaExemplo.shift()
+listaExemplo.shift ()
 ["Esse", "Aquele", "Aqui", "Aí", "Alí", "Acolá", "Isto", "Isso"]
 
 const exPrimeiroItem = listaExemplo.shift()
